@@ -5,6 +5,8 @@ find and fix bugs in your files, and teach it your course notes so its answers u
 
 It runs entirely on your own computer: no account, no API key, no cost.
 
+**Demo video:** <https://youtu.be/oMXbbiXCuL0>
+
 ## Requirements
 
 - Windows 10/11, macOS or Linux
